@@ -14,8 +14,8 @@ The user interface for the software shall be compatible to any    browser such a
 
 * **Register :**
 
-![Registration](https://user-images.githubusercontent.com/25717047/32050777-b19d410c-ba6f-11e7-91ff-20b19ca96439.JPG)
+<img src="https://user-images.githubusercontent.com/25717047/32050777-b19d410c-ba6f-11e7-91ff-20b19ca96439.JPG" width="52%" alt="Registration">
 
 * **Login :**
 
-![Login](https://user-images.githubusercontent.com/25717047/32050821-d505f6ca-ba6f-11e7-84d9-1973fceb7b7c.JPG)
+<img src="https://user-images.githubusercontent.com/25717047/32050821-d505f6ca-ba6f-11e7-84d9-1973fceb7b7c.JPG" width="52%" alt="Login">
