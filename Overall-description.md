@@ -12,10 +12,13 @@ The user interface for the software shall be compatible to any    browser such a
 
 ### **Basic user authentication module :**
 
-* **Register :**
+* **Hardware interface :**
 
-<img src="https://user-images.githubusercontent.com/25717047/32050777-b19d410c-ba6f-11e7-91ff-20b19ca96439.JPG" width="52%" alt="Registration">
+Since the application must run over the internet, all the hardware shall require to connect internet will be hardware interface for the system. The existing **LAN card**, **ethernet cable**, and **printer** are used as hardware interfaces.
 
-* **Login :**
+* **Software interface :**
 
-<img src="https://user-images.githubusercontent.com/25717047/32050821-d505f6ca-ba6f-11e7-84d9-1973fceb7b7c.JPG" width="52%" alt="Login">
+    1. Booking system module which will calculate the total fare of the user.
+    2. Operating System (OS) - Adaptive to all the environments.
+    3. Database: MySQL.
+    4. Development tool / Languages - XAMPP, Bootstrap (v4-alpha 6), HTML 5, CSS 3, PHP-5.6.25, JavaScript.
