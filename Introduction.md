@@ -1,7 +1,7 @@
 
 ### **Purpose :** 
 
-The major Purpose of the SRS is to form a structured layout containing all the functional and non-functional requirements thereby providing ease and depicting the overview of the project, its goals and parameters. The purpose of the document is to collect and analyze all assorted ideas that have come up to define the system, its requirements with respect to customers.
+The major purpose of the SRS is to form a structured layout containing all the functional and non-functional requirements thereby providing ease and depicting the overview of the project, its goals and parameters. The purpose of the document is to collect and analyze all assorted ideas that have come up to define the system, its requirements with respect to customers.
 
 ### **Scope :**
 
